@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://kdarkacy.com/</loc>
+    <image:image>
+      <image:loc>https://kdarkacy.com/kdarkacy_svg.png</image:loc>
+      <image:title>kdarkacy logo</image:title>
+      <image:caption>kdarkacy official brand PNG logo - GFX &amp; VFX designer</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kdarkacy.com/favicon.png</image:loc>
+      <image:title>kdarkacy favicon</image:title>
+      <image:caption>kdarkacy site icon favicon</image:caption>
+    </image:image>
+  </url>
+</urlset>
